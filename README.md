@@ -7,7 +7,7 @@
 
 - 📫 Reach me at **jeffreylustica2@gmail.com**
 
-- 📄 View my resume [here](https://res.cloudinary.com/deqjmbfer/image/upload/v1793013668/portfolio/effkhi4uhpdky6novz0x.pdf)  
+- 📄 View my resume [here](https://res.cloudinary.com/deqjmbfer/image/upload/v1797521267/portfolio/dep9k9vqoildm1r4q5zw.pdf)  
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
